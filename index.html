@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+        <div class="upper">
+            <div class="day inner">
+                <p class="inPara">DAY</p>
+                <input type="text" placeholder="DD" class="inp inpDate">
+            </div>
+            <div class="month inner">
+                <p class="inPara">MONTH</p>
+                <input type="text" placeholder="MM" class="inp inpMonth">
+            </div>
+            <div class="year inner">
+                <p class="inPara">YEAR</p>
+                <input type="text" placeholder="YYYY" class="inp inpYear">
+            </div>
+        </div>
+        <button class="btn" id="button">&#8595;</button>
+        <div class="lower">
+            <p class="mainPara">
+                <span class="outputYear mainSpan">--</span>
+                <span>years</span>
+            </p>
+            <p class="mainPara">
+                <span class="outputMonth mainSpan">--</span>
+                <span>months</span>
+            </p>
+            <p class="mainPara">
+                <span class="outputDay mainSpan">--</span>
+                <span>days</span>
+            </p>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
